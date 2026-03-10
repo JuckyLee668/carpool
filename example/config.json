@@ -1,0 +1,27 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "src": "src/pages/Home.tsx"
+    },
+    {
+      "path": "/find",
+      "src": "src/pages/FindRide.tsx"
+    },
+    {
+      "path": "/offer",
+      "src": "src/pages/OfferRide.tsx"
+    },
+    {
+      "path": "/profile",
+      "src": "src/pages/Profile.tsx"
+    }
+  ],
+  "components": [
+    {"name": "Header", "src": "src/components/Header.tsx"},
+    {"name": "Footer", "src": "src/components/Footer.tsx"},
+    {"name": "SearchForm", "src": "src/components/SearchForm.tsx"},
+    {"name": "RideCard", "src": "src/components/RideCard.tsx"},
+    {"name": "FeatureSection", "src": "src/components/FeatureSection.tsx"}
+  ]
+}

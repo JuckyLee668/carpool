@@ -1,0 +1,13 @@
+{
+  "name": "carpool-app",
+  "version": "1.0.0",
+  "description": "地区顺风车应用 - 人找车和车找人",
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "install:all": "cd frontend && npm install && cd ../backend && npm install"
+  },
+  "keywords": ["carpool", "vue", "nodejs"],
+  "author": "",
+  "license": "MIT"
+}
